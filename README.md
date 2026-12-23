@@ -1,0 +1,47 @@
+# Arma Balance
+
+A fan-made balance fork of [Jstackzz's MK-3D-rollback](https://github.com/Jstackzz/MK-3D-rollback) for Mortal Kombat: Armageddon (Xbox). It only fixes things you could not get out of. The rest is meant to feel like Arma.
+
+**This is a test build.** Try it, break it, and say what feels wrong.
+
+## Download
+
+Get `Arma-Balance-Test-1.zip` from the [Releases](../../releases) page. Windows, 64-bit.
+
+**No game files are included.** You need a disc image of your own Xbox copy of Armageddon.
+
+## What it changes
+
+| | Before | Now |
+|---|---|---|
+| **Air cancel infinites** | You could get juggled forever | Two cancels per combo. After a third, the next hit ends it |
+| **Kenshi's 3,3 infinite** | Holding block didn't always work | Standing block works again, like on Wii |
+| **Throw loops** | You could be thrown again before you could move | You can't be thrown again until you can act |
+| **Hit after your breaker** | Up close, you couldn't block the wakeup | You can block it, if you guess stand or crouch right |
+
+Damage and wakeups are the same. Insta-kill stage traps are off online unless both players turn them on, or the lobby host does.
+
+## How to play
+
+1. Unzip the whole folder. Don't run it from inside the zip.
+2. Start `MK3DLauncher.exe`.
+3. Use **BUILD GAME** with your disc image. The first start takes a few minutes with a black window.
+4. Make an account and log in. It has its own server and its own accounts, so use a new password you don't use anywhere else.
+5. Go to **Kasual** and press **FIND MATCH**.
+
+Windows may warn you about it, because the build isn't signed. Only download it from this page. The SHA-256 of the zip is in the release notes if you want to check it.
+
+It can't play against the official version.
+
+## Good to know
+
+- Both players need the same build. Compare `VERSION.txt` if something looks off.
+- Matches go through the server, so players don't see each other's IP address.
+- Breaking an air combo is not changed yet.
+- It's a small test server, so it may be offline at times.
+
+## Credits
+
+Built on MK-3D-rollback by Jstackzz and its contributors (MIT license, see `LICENSES` in the zip). Please don't send them bug reports about this fork.
+
+This is a free fan project. It is not made or supported by the original project, Midway or Warner Bros. Mortal Kombat belongs to its owners.
