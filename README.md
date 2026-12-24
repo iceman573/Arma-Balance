@@ -6,15 +6,22 @@ A fan-made balance fork of [Jstackzz's MK-3D-rollback](https://github.com/Jstack
 
 ## Download
 
-Get `Arma-Balance-Test-1.zip` from the [Releases](../../releases) page. Windows, 64-bit.
+Get `Arma-Balance-Test-2.zip` from the [Releases](../../releases) page. Windows, 64-bit.
 
 **No game files are included.** You need a disc image of your own Xbox copy of Armageddon.
+
+**Have the first build?** Close it, then unzip this one over your old folder and say yes to replacing files. Your account and settings stay. If it asks to build the game again, let it.
+
+## What's new
+
+- **Test build 2:** going over the air cancel limit slammed the other player over and over instead of once. Now the first slam ends the combo. Found by a player.
+- **Test build 1:** the first four fixes.
 
 ## What it changes
 
 | | Before | Now |
 |---|---|---|
-| **Air cancel infinites** | You could get juggled forever | Two cancels per combo. After a third, the next hit ends it |
+| **Air cancel infinites** | You could get juggled forever | Two cancels per combo. After a third, the next hit slams them and ends it |
 | **Kenshi's 3,3 infinite** | Holding block didn't always work | Standing block works again, like on Wii |
 | **Throw loops** | You could be thrown again before you could move | You can't be thrown again until you can act |
 | **Hit after your breaker** | Up close, you couldn't block the wakeup | You can block it, if you guess stand or crouch right |
