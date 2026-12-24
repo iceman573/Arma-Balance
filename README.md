@@ -6,7 +6,7 @@ A fan-made balance fork of [Jstackzz's MK-3D-rollback](https://github.com/Jstack
 
 ## Download
 
-Get `Arma-Balance-Test-3.zip` from the [Releases](../../releases) page. Windows, 64-bit.
+Get `Arma-Balance-Test-4.zip` from the [Releases](../../releases) page. Windows, 64-bit.
 
 **No game files are included.** You need a disc image of your own Xbox copy of Armageddon.
 
@@ -14,6 +14,7 @@ Get `Arma-Balance-Test-3.zip` from the [Releases](../../releases) page. Windows,
 
 ## What's new
 
+- **Test build 4:** two air cancels per combo again, and a different ending. After the second one your next air string is the game's own finishing version, and its last hit knocks them far away. From player feedback.
 - **Test build 3:** one air cancel per combo instead of two, and a better ending. The next air string lands in full, and its last hit knocks them away with one of the game's own reactions instead of slamming them on the first hit. From player feedback.
 - **Test build 2:** going over the air cancel limit slammed the other player over and over instead of once. Now the first slam ends the combo. Found by a player.
 - **Test build 1:** the first four fixes.
@@ -22,7 +23,7 @@ Get `Arma-Balance-Test-3.zip` from the [Releases](../../releases) page. Windows,
 
 | | Before | Now |
 |---|---|---|
-| **Air cancel infinites** | You could get juggled forever | One cancel per combo. Your next air string (like 1,1,2) still lands, then its third hit knocks them away and ends it |
+| **Air cancel infinites** | You could get juggled forever | Two cancels per combo. After the second, your next air string (like 1,1,2) still lands, then its third hit knocks them away and ends it |
 | **Kenshi's 3,3 infinite** | Holding block didn't always work | Standing block works again, like on Wii |
 | **Throw loops** | You could be thrown again before you could move | You can't be thrown again until you can act |
 | **Hit after your breaker** | Up close, you couldn't block the wakeup | You can block it, if you guess stand or crouch right |
