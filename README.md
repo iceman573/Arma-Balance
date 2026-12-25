@@ -6,7 +6,7 @@ A fan-made balance fork of [Jstackzz's MK-3D-rollback](https://github.com/Jstack
 
 ## Download
 
-Get `Arma-Balance-Test-5.zip` from the [Releases](../../releases) page. Windows, 64-bit.
+Get `Arma-Balance-Test-6.zip` from the [Releases](../../releases) page. Windows, 64-bit.
 
 **No game files are included.** You need a disc image of your own Xbox copy of Armageddon.
 
@@ -14,6 +14,11 @@ Get `Arma-Balance-Test-5.zip` from the [Releases](../../releases) page. Windows,
 
 ## What's new
 
+- **Test build 6:** fights play the same. This one is about lobbies and the launcher.
+  - Holding or mashing A as the online select screen opens no longer picks a fighter for you (player 2 kept getting Sektor).
+  - The launcher does less during a match, which may help if yours got stuck when one ended. If it still does, it writes down where and sends that to the server when you next sign in. Nothing personal is in it.
+  - Watching a match no longer jumps in front of whatever else you are doing.
+  - On the server, for everyone: leaving a lobby and coming back no longer replays the last match, and one stuck launcher no longer holds a lobby up for minutes.
 - **Test build 5:** after two air cancels, 1,1,3,4 can end in its throw again. Build 4 knocked them away on the 3. 1,1,2 ends as it did. Found by a player. Watching other people's matches works again too.
 - **Test build 4:** two air cancels per combo again, and a different ending. After the second one your next air string is the game's own finishing version, and its last hit knocks them far away. From player feedback.
 - **Test build 3:** one air cancel per combo instead of two, and a better ending. The next air string lands in full, and its last hit knocks them away with one of the game's own reactions instead of slamming them on the first hit. From player feedback.
@@ -45,7 +50,7 @@ It can't play against the official version.
 
 ## Good to know
 
-- Both players need the same build. Compare `VERSION.txt` if something looks off.
+- Builds 5 and 6 can play each other. Anything older has to update.
 - Matches go through the server, so players don't see each other's IP address.
 - Breaking an air combo is not changed yet.
 - It's a small test server, so it may be offline at times.
