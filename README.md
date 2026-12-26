@@ -12,6 +12,12 @@ Get `Arma-Balance-Test-6.zip` from the [Releases](../../releases) page. Windows,
 
 **Have an older build?** Close it, then unzip this one over your old folder and say yes to replacing files. Your account and settings stay. If it asks to build the game again, let it.
 
+## Chess Kombat (test)
+
+Deception's Chess Kombat, made for Armageddon and played online. You move your fighters around a board in your browser, and every attack is a real fight in Arma. Pieces keep the damage they took, and losing your Leader loses the game.
+
+Get `Arma-Balance-Chess-Test-1.zip` from the [Releases](../../releases) page. Both players, and anyone watching, need it. It is separate from the normal test build, and it can still play normal matches against build 6.
+
 ## What's new
 
 - **Test build 6:** fights play the same. This one is about lobbies and the launcher.
