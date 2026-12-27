@@ -1,0 +1,8 @@
+{
+    "version":  "2.0.44",
+    "url":  "https://github.com/iceman573/Arma-Balance/releases/download/test-8/auto-update-2.0.44.zip",
+    "sha256":  "7ebbf0f8c0dec85e50b703cede94fb8f2d92c61637c6aebb9466eb930c0dd2a4",
+    "size":  99668154,
+    "notes":  "Test build 8: a random stage is any of the 34, and updates come through the launcher from now on.",
+    "page":  "https://github.com/iceman573/Arma-Balance/releases/tag/test-8"
+}
