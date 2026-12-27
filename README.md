@@ -1,5 +1,7 @@
 # Arma Balance
 
+**Newest download: [Test build 7](https://github.com/iceman573/Arma-Balance/releases/tag/test-7)** with US and England servers. Everyone you play needs the same build.
+
 A fan-made balance fork of [Jstackzz's MK-3D-rollback](https://github.com/Jstackzz/MK-3D-rollback) for Mortal Kombat: Armageddon (Xbox). It only fixes things you could not get out of. The rest is meant to feel like Arma.
 
 **This is a test build.** Try it, break it, and say what feels wrong.
