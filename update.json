@@ -1,0 +1,8 @@
+{
+    "version":  "2.0.45",
+    "url":  "https://github.com/iceman573/Arma-Balance/releases/download/test-9/auto-update-2.0.45.zip",
+    "sha256":  "6538e7c701582b4487d4a4727841f8c6aca8d8c58089eac59426730cdc9a3983",
+    "size":  99668157,
+    "notes":  "Test build 9: a random stage is any of the 34, and updates come through the launcher from now on.",
+    "page":  "https://github.com/iceman573/Arma-Balance/releases/tag/test-9"
+}
